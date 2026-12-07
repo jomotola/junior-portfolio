@@ -1,8 +1,8 @@
-# Omotola's Personal Website 💖
+# Omotola's Personal Website 
 
 A personal portfolio website showcasing my projects and skills as an aspiring software engineer. It uses a soft pink aesthetic and focuses on clean design, responsiveness, and user-friendly interactions.
 
-## Features ✨
+## Features 
 
 - Responsive design for desktop and mobile
 - Sticky glassy navigation bar
@@ -10,14 +10,14 @@ A personal portfolio website showcasing my projects and skills as an aspiring so
 - Contact form using Formspree
 - Custom cursor and aesthetic UI elements
 
-## Built With 🛠️
+## Built With 
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Formspree (for contact form)
 
-## Projects Included 📂
+## Projects Included 
 - Music Player 
 - JavaScript Adventure Game 
 - Snake Game 
